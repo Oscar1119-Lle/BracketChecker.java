@@ -12,6 +12,7 @@ public class BracketChecker {
         }
         scanner.close();
     }
+
     public static boolean isBalanced(String str) {
         Deque<Character> stack = new ArrayDeque<>();
         for (char ch : str.toCharArray()) {
@@ -30,7 +31,7 @@ public class BracketChecker {
         }
         return stack.isEmpty();
     }
-
+    
     private static boolean isMatchingPair(char open, char close) {
         return (open == '(' && close == ')') ||
                (open == '[' && close == ']') ||
